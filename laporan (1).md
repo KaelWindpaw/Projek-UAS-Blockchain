@@ -1,4 +1,4 @@
-# Laporan Praktikum 14–15: IPFS & Deployment Sepolia
+# Laporan Praktikum UAS - IPFS & Deployment Sepolia
 
 **Proyek:** dApp ComLedger — Buku Besar Penjualan Toko Komputer
 **Mata kuliah:** Teknologi & Rekayasa Blockchain — UIN Siber Syekh Nurjati Cirebon
